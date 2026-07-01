@@ -1,0 +1,9 @@
+{
+  "name": "词枝 · 生词整理",
+  "short_name": "词枝",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4efe5",
+  "theme_color": "#f4efe5",
+  "description": "离线单词、释义与衍生联想笔记整理工具"
+}
